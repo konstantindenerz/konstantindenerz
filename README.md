@@ -8,12 +8,12 @@
 <p align="center">
   <a rel="me" href="https://konstantin-denerz.com/"><img alt="Blog" src="https://img.shields.io/badge/konstantin--denerz.com-161b22?style=for-the-badge&logo=rss&logoColor=white"></a>
   <a rel="me" href="https://codepen.io/konstantindenerz"><img alt="CodePen" src="https://img.shields.io/badge/CodePen-161b22?style=for-the-badge&logo=codepen&logoColor=white"></a>
-  <a rel="me" href="https://mastodon.world/@konstantindenerz"><img alt="Mastodon" src="https://img.shields.io/badge/Mastodon-161b22?style=for-the-badge&logo=mastodon&logoColor=white"></a>
+  <a rel="me" href="https://x.com/kdenerz"><img alt="X" src="https://img.shields.io/badge/@kdenerz-161b22?style=for-the-badge&logo=x&logoColor=white"></a>
   <a rel="me" href="https://www.youtube.com/@konstantindenerz"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-161b22?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
 
-- 🧭 **Idea → product, end to end.** Shaping fuzzy concepts, then architecture, frontend and backend.
-- 🛠️ **Angular · Python · Generative AI.** AI to explore fast, engineering to make it last.
+- 🧭 **Idea → product, end to end.** Turning fuzzy concepts into clear product decisions, then shipping them.
+- 🛠️ **Full-stack & Generative AI.** Web, backend and AI features: the right tools for the product, built to last.
 - 🎨 **UX/UI & design systems.** From Figma to consistent code: product, design and engineering evolve together.
 
 ## ⌨️ k0d3ball35
