@@ -6,15 +6,8 @@
   "main": "./index.js",
   "files": [
     "index.js",
-    "bin/output",
-    "bin/output-q",
-    "bin/output-i",
-    "bin/output-a"
+    "src"
   ],
-  "scripts": {
-    "postinstall": "node ./index.js",
-    "build": "node ./build.js"
-  },
   "type": "module",
   "engines": {
     "node": ">=14.17.0"
@@ -38,9 +31,5 @@
   "homepage": "https://konstantin-denerz.com",
   "bugs": {
     "url": "https://github.com/konstantindenerz/konstantindenerz/issues"
-  },
-  "devDependencies": {
-    "boxen": "^7.0.1",
-    "chalk": "^5.2.0"
   }
 }

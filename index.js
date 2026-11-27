@@ -1,34 +1,44 @@
 #!/usr/bin/env node
 
-import {readFileSync} from 'fs';
-import {dirname, join} from 'path';
-import {fileURLToPath} from 'url';
+import {run, variants} from './src/card.js';
 
-const args = process.argv;
+const DEFAULT_VARIANT = 'gibson';
 
-if (args.includes('-h')) {
-    console.log(`\r\nUsage: npx konstantindenerz@latest [options]\r\n
-Options: 
-   -q              Show card with QR code
-   -i              Show card with icons (Requires font like nerd font)
-   -a              Show card with icons and QR code
-        `)
+const args = process.argv.slice(2);
+const has = (...flags) => flags.some((flag) => args.includes(flag));
 
+if (has('-h', '--help')) {
+    console.log(`
+Usage: npx konstantindenerz@latest [options]
+
+Options:
+   -q                     Show the QR code
+   -i                     Show icons (requires a Nerd Font)
+   -a                     Show icons and the QR code
+   -v, --variant <name>   Card design: gibson (default) or deck
+   --static               Skip the intro animation
+   -h, --help             Show this help
+
+Colors follow NO_COLOR and FORCE_COLOR.
+`);
     process.exit(0);
 }
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-let contentPath = 'bin/output';
-if (args.includes('-q')) {
-    contentPath += '-q';
+let variant = DEFAULT_VARIANT;
+const variantAt = args.findIndex((arg) => arg === '-v' || arg === '--variant' || arg.startsWith('--variant='));
+if (variantAt !== -1) {
+    const arg = args[variantAt];
+    variant = arg.includes('=') ? arg.split('=')[1] : args[variantAt + 1];
 }
 
-if (args.includes('-i')) {
-    contentPath += '-i';
+if (!Object.keys(variants).includes(variant)) {
+    console.error(`Unknown variant "${variant || ''}". Choose one of: ${Object.keys(variants).join(', ')}`);
+    process.exit(1);
 }
 
-if (args.includes('-a')) {
-    contentPath += '-a';
-}
-const output = readFileSync(join(__dirname, contentPath), 'utf8');
-console.log(output);
+await run({
+    variant,
+    qr: has('-q', '-a'),
+    icons: has('-i', '-a'),
+    still: has('--static'),
+});
