@@ -42,6 +42,20 @@ Open hardware, work in progress.
 
 **[▶ Browse the gallery](https://konstantin-denerz.com/codepen-archive/)** · [Source](https://github.com/konstantindenerz/codepen-archive)
 
+## 📇 Business card for your terminal
+
+```sh
+npx konstantindenerz
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-light.webp">
+  <img alt="Terminal business card: a skyline drawn in Braille dots above name, role, a one-line pitch and links" src="assets/card-dark.webp" width="600">
+</picture>
+
+Drawn at runtime, with no dependencies. `-a` adds icons and a QR code, `-v deck` shows the career timeline, `-h` lists all options.
+
 ## ✍️ Latest writing
 
 - <a rel="alternate" href="https://konstantin-denerz.com/cc-notifynub-a-pixel-art-companion-for-claude-code-in-tmux/">cc-notifynub: A Pixel-Art Companion for Claude Code in tmux</a>
