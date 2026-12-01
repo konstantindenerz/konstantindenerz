@@ -58,6 +58,7 @@ Drawn at runtime, with no dependencies. `-a` adds icons and a QR code, `-v deck`
 
 ## ✍️ Latest writing
 
+- <a rel="alternate" href="https://konstantin-denerz.com/build-the-gibson-in-your-terminal/">Build the Gibson in Your Terminal</a>
 - <a rel="alternate" href="https://konstantin-denerz.com/cc-notifynub-a-pixel-art-companion-for-claude-code-in-tmux/">cc-notifynub: A Pixel-Art Companion for Claude Code in tmux</a>
 - <a rel="alternate" href="https://konstantin-denerz.com/quickstart-angular-19-testing-with-jest-and-neovim/">Quickstart: Angular 19 Testing with Jest and Neovim</a>
 - <a rel="alternate" href="https://konstantin-denerz.com/view-transitions-with-angular-spa/">View Transitions with Angular (SPA)</a>
