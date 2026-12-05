@@ -22,7 +22,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/k0d3ball35-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="assets/k0d3ball35-light.webp">
-    <img alt="k0d3ball35 right half rotating in 3D, exploding into its layers (keycaps, switches, PCB, battery, case) and back" src="assets/k0d3ball35-dark.webp" width="800">
+    <img alt="k0d3ball35 split keyboard in 3D: both halves side by side, the camera moves in on the right half, which explodes into its layers (keycaps, switches, PCB, battery, case) and snaps back together" src="assets/k0d3ball35-dark.webp" width="800">
   </picture>
 </a>
 
