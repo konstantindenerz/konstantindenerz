@@ -38,7 +38,7 @@ Open hardware, work in progress.
   <img alt="Kroko Quest: a crocodile with sunglasses surfs between four islands at sunset, each island is a set of exercises with stars to earn" src="assets/kroko-quest.webp" width="800">
 </a>
 
-A **learning game for English and maths** in a 3D world, in German. Kroko surfs from island to island, vocabulary is typed on the keyboard.
+A **learning game for English and maths** in a 3D world, in German. The topics are from **grade 5**, grade 6 comes later. Kroko surfs from island to island, vocabulary is typed on the keyboard.
 Babylon.js and models built with Blender scripts. No account, the progress stays in the browser.
 
 **[▶ Play](https://konstantin-denerz.com/kroko-quest/)** · [Source](https://github.com/konstantindenerz/kroko-quest)
