@@ -32,6 +32,17 @@ Open hardware, work in progress.
 
 **[▶ Spin it in 3D](https://konstantin-denerz.com/k0d3ball35/#explorer)** · [Project page](https://konstantin-denerz.com/k0d3ball35/) · [Source](https://github.com/konstantindenerz/k0d3ball35)
 
+## 🐊 Kroko Quest
+
+<a href="https://konstantin-denerz.com/kroko-quest/">
+  <img alt="Kroko Quest: a crocodile with sunglasses surfs between four islands at sunset, each island is a set of exercises with stars to earn" src="assets/kroko-quest.webp" width="800">
+</a>
+
+A **learning game for English and maths** in a 3D world, in German. Kroko surfs from island to island, vocabulary is typed on the keyboard.
+Babylon.js and models built with Blender scripts. No account, the progress stays in the browser.
+
+**[▶ Play](https://konstantin-denerz.com/kroko-quest/)** · [Source](https://github.com/konstantindenerz/kroko-quest)
+
 ## 🎨 CodePen Archive
 
 <a href="https://konstantin-denerz.com/codepen-archive/">
