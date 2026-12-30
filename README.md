@@ -32,6 +32,17 @@ Open hardware, work in progress.
 
 **[▶ Spin it in 3D](https://konstantin-denerz.com/k0d3ball35/#explorer)** · [Project page](https://konstantin-denerz.com/k0d3ball35/) · [Source](https://github.com/konstantindenerz/k0d3ball35)
 
+## 🎛️ grooveterm
+
+<a href="https://konstantin-denerz.com/grooveterm/">
+  <img alt="grooveterm as a silver 3D machine with red light under it, the panel shows the knobs, keys and steps of the program" src="assets/grooveterm.webp" width="800">
+</a>
+
+An **acid bassline and a drum machine for the terminal**, modelled on the TB-303 and the TR-606. It has 16-step sequencers, parameter locks and MIDI.
+Written in Rust, every sound is synthesized, no samples. It also runs in the browser, with a tutorial that builds an acid track from one note.
+
+**[▶ Play](https://konstantin-denerz.com/grooveterm/)** · [Tutorial](https://konstantin-denerz.com/grooveterm/acid.html) · [Source](https://github.com/konstantindenerz/grooveterm)
+
 ## 🐊 Kroko Quest
 
 <a href="https://konstantin-denerz.com/kroko-quest/">
